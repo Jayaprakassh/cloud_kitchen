@@ -1,0 +1,12 @@
+:root{--bg:#f3f6f4;--card:#fff;--ink:#14261f;--line:#cfdcd5;--brand:#0f6b4f;--hot:#f2b705;--bad:#b3261e;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1a16;--card:#172620;--ink:#e8f1ec;--line:#2d4339;--brand:#3fbf93;--bad:#ff8a80;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Hind Madurai',system-ui,sans-serif}
+header{padding:16px;border-bottom:4px solid var(--hot)}h1{margin:0;font-size:1.6rem;color:var(--brand)}
+nav{display:flex;gap:4px;padding:8px 16px;overflow-x:auto}
+main{max-width:860px;margin:auto;padding:0 16px 40px}
+button,input{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+button{cursor:pointer}button.go,nav button[aria-current]{background:var(--brand);color:var(--bg);border-color:var(--brand)}
+.form{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.form input{flex:1;min-width:130px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:12px;background:var(--card);border-bottom:1px solid var(--line)}
+.row img{width:56px;height:56px;object-fit:cover;border-radius:6px}.row span{flex:1}
+.low{border-left:6px solid var(--bad)}.alert{color:var(--bad);font-weight:600}
